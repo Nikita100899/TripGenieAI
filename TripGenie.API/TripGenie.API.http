@@ -1,0 +1,6 @@
+@TripGenie.API_HostAddress = http://localhost:5107
+
+GET {{TripGenie.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

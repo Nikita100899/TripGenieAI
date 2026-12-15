@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TripGenie.API/TripGenie.API.csproj" />
+  <Project Path="TripGenie.Web/TripGenie.Web.csproj" />
+</Solution>
